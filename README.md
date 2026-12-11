@@ -61,7 +61,7 @@ This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-##Notes
+## Notes
 ```
 - Ensure that the input for predictions is numeric and follows the correct format(`value1,value2`)
 - Modify the dataset loading path in the script if necessary.
